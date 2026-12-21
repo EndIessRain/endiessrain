@@ -1,14 +1,8 @@
 <p align="center">
-  <img src="./rain.svg" width="100%" alt="Undine — When nothing is going right, go left.">
+  <strong>HUST</strong> &nbsp; · &nbsp; UC Berkeley CS (2026)
 </p>
 
-<p align="center">
-  <strong>HUST</strong> &nbsp; · &nbsp; UC Berkeley CS 188 (2026)
-</p>
-
-Hi, I’m Undine. I tend to think in paragraphs and speak in short sentences. Sometimes the longer version makes it onto [my blog ↗](https://endiessrain.github.io/).
-
-What I love about open source is that a stranger can save me an entire afternoon with a few lines of code they wrote years ago. I’d like to be that stranger for someone else.
+When nothing is going right, go left.
 
 <p align="center">
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=EndIessRain&amp;label=views&amp;color=677EB1&amp;style=flat">
